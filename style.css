@@ -169,7 +169,7 @@ a {
 #btn {
     background-color: #f08804;
 }
-.contentbox1 {
+/* .contentbox1 {
     width: 200px;
     height: 200px;
     margin: 25px;
@@ -178,8 +178,8 @@ a {
     align-items: center;
     background-color: rgba(255, 0, 0, 0.5);
     border: 5px solid purple;
-}
-.contentbox2 {
+} */
+/* .contentbox2 {
     width: 200px;
     height: 200px;
     margin: 25px;
@@ -188,8 +188,8 @@ a {
     align-items: center;
     background-color: rgba(0, 255, 0, 0.5);
     border: 5px solid purple;
-}
-.contentbox3 {
+} */
+/* .contentbox3 {
     width: 200px;
     height: 200px;
     margin: 25px;
@@ -198,14 +198,14 @@ a {
     align-items: center;
     background-color: rgba(0, 0, 255, 0.5);
     border: 5px solid purple;
-}
-.boxfooter {
+} */
+/* .boxfooter {
     height: 75px;
     background-color: #0f1111;
     display: flex;
     justify-content: center;
     align-items: center;
-}
+} */
 /* ? Q: 02 */
 /* * Add borders to all the divs. */
 /* ? Q: 03 */
