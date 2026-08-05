@@ -1,71 +1,138 @@
-    /* TODO LEVEL: 1 */
-    /* ! test: 01 */
-    /* ? Q1: */
-    /* * Create a simple div with an id "box". */
-    /* * Add some text content inside the div. */
-    /* * Set its background color to blue. */
-    /* #box {
-        background-color: rgb(0, 255, 0);
-        color: rgb(255, 0, 0);
-        font-family: Arial;
-    } */
+/* TODO LEVEL: 1 */
+/* ! test: 01 */
+/* ? Q1: */
+/* * Create a simple div with an id "box". */
+/* * Add some text content inside the div. */
+/* * Set its background color to blue. */
+/* #box {
+    background-color: rgb(0, 255, 0);
+    color: rgb(255, 0, 0);
+    font-family: Arial;
+} */
 
-    /* ? Q2: */
-    /* * Create 3 headings with h1, h2, & h3. */
-    /* * Give them all a class "heading" & set color of "heading" to red. */
-    /* .heading {
-        color: rgb(255, 0, 0);
-        font-family: Arial;
-        text-transform: lowercase;
-    } */
-    
-    /* ? Q3: */
-    /* * Create a button & set its background color to : */
-    /* * green using css stylesheet */
-    /* * 2. blue using style tag */
-    /* * 3. pink using inline style */
-    /* #btn {
-        background-color: rgb(226, 151, 164);
-    } */
-    /* button {
-        background-color: rgb(0, 255, 0);
-    } */
+/* ? Q2: */
+/* * Create 3 headings with h1, h2, & h3. */
+/* * Give them all a class "heading" & set color of "heading" to red. */
+/* .heading {
+    color: rgb(255, 0, 0);
+    font-family: Arial;
+    text-transform: lowercase;
+} */
 
-
-    /* ! test:2 */
-    /* ? Q1: */
-    /* * Create a heading centred on the page all of its text capitalized by default. */
-    /* h1 {
-        text-align: center;
-        text-transform: capitalize;
-    } */
-    /* ? Q2: */
-    /* * Set the font family of all the content in the document to "Times New Roman". */
-    /* #font {
-        font-family: Arial;
-    } */
-
-    /* ? Q3: */
-    /* * Create one div inside another div. */
-    /* * Set id & text "outer" for the first one & "inner" for the second one. */
-    /* * Set the outer div text size to 25px & inner div text size to 10px. */
-
-    /* #outer {
-        font-size: 25px;
-    } */
-
-    /* #inner {
-        font-size: 10px;
-    } */
+/* ? Q3: */
+/* * Create a button & set its background color to : */
+/* * green using css stylesheet */
+/* * 2. blue using style tag */
+/* * 3. pink using inline style */
+/* #btn {
+    background-color: rgb(226, 151, 164);
+} */
+/* button {
+    background-color: rgb(0, 255, 0);
+} */
 
 
-    /* TODO LEVEL: 2 */
-    /* ! text: 1 */
-    /* ? Q1: */
-    /* * Create a div with height & width of 100px. */
-    /* * Set its background color to green & the border radius to 50%. */
-    /* ? Q2: */
-    /* * Create the folloing navbar. */
+/* ! test:2 */
+/* ? Q1: */
+/* * Create a heading centred on the page all of its text capitalized by default. */
+/* h1 {
+    text-align: center;
+    text-transform: capitalize;
+} */
+/* ? Q2: */
+/* * Set the font family of all the content in the document to "Times New Roman". */
+/* #font {
+    font-family: Arial;
+} */
+
+/* ? Q3: */
+/* * Create one div inside another div. */
+/* * Set id & text "outer" for the first one & "inner" for the second one. */
+/* * Set the outer div text size to 25px & inner div text size to 10px. */
+
+/* #outer {
+    font-size: 25px;
+} */
+
+/* #inner {
+    font-size: 10px;
+} */
+
+
+/* TODO LEVEL: 2 */
+/* ! text: 1 */
+/* ? Q1: */
+/* * Create a div with height & width of 100px. */
+/* * Set its background color to green & the border radius to 50%. */
+/* .div {
+    color: red;
+    height: 200px;
+    width: 200px;
+    margin: 40px auto;
+    font-size: 45px;
+    font-weight: 700;
+    background-color: green;
+    border-radius: 50%;
+    border: 5px solid blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+/* .parent {
+    height: 600px;
+    width: 200px;
+    margin: 40px auto;
+    background-color: black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+} */
+/* .child1 {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: red;
+} */
+/* .child2 {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: yellow;
+} */
+/* .child3 {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: green;
+} */
+
+/* ? Q2: */
+/* * Create the folloing navbar. */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: white;
+    font-family: Arisl;
+}
+/* .navbar {
+    height: 70px;
+    background-color: #0f1111;
+} */
+/* #logo {
+    color: #f08804;
+    font-size: 25px;
+} */
+/* a {
+    margin-right: 270px;
+    text-decoration: none;
+} */
+/* #btn {
+    background-color: #f08804;
+} */
 
 
 
@@ -78,16 +145,15 @@
 
 
 
-
-    /* .box {
-        font-size: 50px;
-        color: red;
-        height: 200px;
-        width: 200px;
-        background-color: green;
-        border: 20px double red;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50px;
-    } */
+/* .box {
+    font-size: 50px;
+    color: red;
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    border: 20px double red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+} */
