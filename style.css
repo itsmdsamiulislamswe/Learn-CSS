@@ -140,35 +140,36 @@ a {
 /* * Create a webpage layout with a header, a footer & a content area containing 3 divs. */
 /* * Set the height & width of divs to 100px. */
 /* * (add the previous navbar in the header) */
+/* 
 * {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
     color: white;
     font-family: Arisl;
-}
-main {
+} */
+/* main {
     height: 3000px;
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
     align-items: center;
-}
-.navbar {
+} */
+/* .navbar {
     height: 70px;
     background-color: #0f1111;
-}
-#logo {
+} */
+/* #logo {
     color: #f08804;
     font-size: 25px;
-}
-a {
+} */
+/* a {
     margin-right: 270px;
     text-decoration: none;
-}
-#btn {
+} */
+/* #btn {
     background-color: #f08804;
-}
+} */
 /* .contentbox1 {
     width: 200px;
     height: 200px;
