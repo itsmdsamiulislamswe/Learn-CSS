@@ -111,7 +111,7 @@
 
 /* ? Q: 02 */
 /* * Create the folloing navbar. */
-/* 
+/*
 * {
     margin: 0px;
     padding: 0px;
@@ -119,6 +119,7 @@
     color: white;
     font-family: Arisl;
 }
+
 .navbar {
     height: 70px;
     background-color: #0f1111;
@@ -202,6 +203,7 @@ a {
 } */
 /* .boxfooter {
     height: 75px;
+    width: 100%;
     background-color: #0f1111;
     display: flex;
     justify-content: center;
