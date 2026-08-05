@@ -111,6 +111,7 @@
 
 /* ? Q: 02 */
 /* * Create the folloing navbar. */
+/* 
 * {
     margin: 0px;
     padding: 0px;
@@ -118,19 +119,19 @@
     color: white;
     font-family: Arisl;
 }
-/* .navbar {
+.navbar {
     height: 70px;
     background-color: #0f1111;
-} */
-/* #logo {
+}
+#logo {
     color: #f08804;
     font-size: 25px;
-} */
-/* a {
+}
+a {
     margin-right: 270px;
     text-decoration: none;
-} */
-/* #btn {
+}
+#btn {
     background-color: #f08804;
 } */
 
@@ -139,13 +140,76 @@
 /* * Create a webpage layout with a header, a footer & a content area containing 3 divs. */
 /* * Set the height & width of divs to 100px. */
 /* * (add the previous navbar in the header) */
-
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: white;
+    font-family: Arisl;
+}
+main {
+    height: 3000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.navbar {
+    height: 70px;
+    background-color: #0f1111;
+}
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+a {
+    margin-right: 270px;
+    text-decoration: none;
+}
+#btn {
+    background-color: #f08804;
+}
+.contentbox1 {
+    width: 200px;
+    height: 200px;
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 0, 0, 0.5);
+    border: 5px solid purple;
+}
+.contentbox2 {
+    width: 200px;
+    height: 200px;
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 255, 0, 0.5);
+    border: 5px solid purple;
+}
+.contentbox3 {
+    width: 200px;
+    height: 200px;
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 255, 0.5);
+    border: 5px solid purple;
+}
+.boxfooter {
+    height: 75px;
+    background-color: #0f1111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 /* ? Q: 02 */
 /* * Add borders to all the divs. */
-
 /* ? Q: 03 */
 /* * Add a different background color to each div with an opacity of 0.5 */
-
 /* ? Q: 04 */
 /* * Give the content area an appropriate heighe. */
 
