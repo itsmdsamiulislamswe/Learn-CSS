@@ -216,20 +216,75 @@ a {
 /* ? Q: 04 */
 /* * Give the content area an appropriate heighe. */
 
+/* ! test: 03 */
+/* ? Q: 01 */
+/* * Create the following layout using the given html. */
+/* ? Q: 02 */
+/* * Give the div a height, width & some background image. */
+/* ? Q: 03 */
+/* * Use the appropriate position property  for the div to place it at the right end of the page.(The div should not move even on scroll) */
+/* .para {
+    height: 300px;
+    width: 300px;
+    background-image: url(./images/bird-image-01.jpg);
+    background-size: cover;
+    position: fixed;
+    top: 0px;
+} */
 
+body {
+    text-align: center;
+}
+#container {
+    width: 1870px;
+    height: 930px;
+    border: 5px solid black;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
 
+#flaxbox1 {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    background-color: red;
+    border: 5px solid chocolate;
+}
 
+#flaxbox2 {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    background-color: green;
+    border: 5px solid chocolate;
+}
 
+#flaxbox3 {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    background-color: blue;
+    border: 5px solid chocolate;
+}
 
+#flaxbox4 {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    background-color: yellow;
+    border: 5px solid chocolate;
+}
 
-
-
-
-
-
-
-
-
+/* #flaxbox5 {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    background-color: aqua;
+    border: 5px solid chocolate;
+} */
 
 
 
